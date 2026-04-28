@@ -1,0 +1,259 @@
+[2026-04-28T06:57:55.231+0000] {processor.py:186} INFO - Started process (PID=213) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T06:57:55.234+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T06:57:55.238+0000] {logging_mixin.py:190} INFO - [2026-04-28T06:57:55.237+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T06:58:10.876+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T06:58:10.907+0000] {logging_mixin.py:190} INFO - [2026-04-28T06:58:10.907+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T06:58:10.926+0000] {logging_mixin.py:190} INFO - [2026-04-28T06:58:10.925+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T06:58:10.946+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 15.729 seconds
+[2026-04-28T06:58:41.286+0000] {processor.py:186} INFO - Started process (PID=272) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T06:58:41.289+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T06:58:41.294+0000] {logging_mixin.py:190} INFO - [2026-04-28T06:58:41.293+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T06:58:49.711+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T06:58:49.738+0000] {logging_mixin.py:190} INFO - [2026-04-28T06:58:49.737+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T06:58:49.752+0000] {logging_mixin.py:190} INFO - [2026-04-28T06:58:49.752+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T06:58:49.773+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 8.502 seconds
+[2026-04-28T06:59:19.964+0000] {processor.py:186} INFO - Started process (PID=296) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T06:59:19.966+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T06:59:19.968+0000] {logging_mixin.py:190} INFO - [2026-04-28T06:59:19.968+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T06:59:26.163+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T06:59:26.190+0000] {logging_mixin.py:190} INFO - [2026-04-28T06:59:26.189+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T06:59:26.205+0000] {logging_mixin.py:190} INFO - [2026-04-28T06:59:26.205+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T06:59:26.225+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.267 seconds
+[2026-04-28T06:59:56.516+0000] {processor.py:186} INFO - Started process (PID=321) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T06:59:56.518+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T06:59:56.523+0000] {logging_mixin.py:190} INFO - [2026-04-28T06:59:56.522+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:00:07.703+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:00:07.740+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:00:07.739+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:00:07.763+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:00:07.763+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:00:07.799+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 11.296 seconds
+[2026-04-28T07:00:38.101+0000] {processor.py:186} INFO - Started process (PID=352) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:00:38.103+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:00:38.105+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:00:38.105+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:00:45.169+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:00:45.202+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:00:45.202+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:00:45.220+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:00:45.220+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:00:45.243+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 7.149 seconds
+[2026-04-28T07:01:15.395+0000] {processor.py:186} INFO - Started process (PID=376) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:01:15.397+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:01:15.401+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:01:15.400+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:01:23.516+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:01:23.551+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:01:23.550+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:01:23.568+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:01:23.568+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:01:23.594+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 8.208 seconds
+[2026-04-28T07:01:53.801+0000] {processor.py:186} INFO - Started process (PID=400) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:01:53.803+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:01:53.806+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:01:53.806+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:02:00.743+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:02:00.773+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:02:00.772+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:02:00.789+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:02:00.788+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:02:00.818+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 7.027 seconds
+[2026-04-28T07:02:31.104+0000] {processor.py:186} INFO - Started process (PID=424) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:02:31.106+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:02:31.110+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:02:31.109+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:02:37.816+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:02:37.842+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:02:37.842+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:02:37.857+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:02:37.857+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:02:37.879+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.784 seconds
+[2026-04-28T07:03:08.212+0000] {processor.py:186} INFO - Started process (PID=454) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:03:08.213+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:03:08.216+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:03:08.216+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:03:14.633+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:03:14.660+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:03:14.659+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:03:14.673+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:03:14.673+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:03:14.696+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.491 seconds
+[2026-04-28T07:03:44.983+0000] {processor.py:186} INFO - Started process (PID=478) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:03:44.985+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:03:44.989+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:03:44.989+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:03:51.671+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:03:51.700+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:03:51.700+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:03:51.716+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:03:51.716+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:03:51.741+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.767 seconds
+[2026-04-28T07:04:21.861+0000] {processor.py:186} INFO - Started process (PID=502) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:04:21.863+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:04:21.866+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:04:21.866+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:04:28.030+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:04:28.056+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:04:28.055+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:04:28.070+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:04:28.070+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:04:28.094+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.240 seconds
+[2026-04-28T07:04:58.410+0000] {processor.py:186} INFO - Started process (PID=526) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:04:58.412+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:04:58.415+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:04:58.415+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:05:04.335+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:05:04.362+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:05:04.361+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:05:04.376+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:05:04.376+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:05:04.398+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 5.998 seconds
+[2026-04-28T07:05:34.684+0000] {processor.py:186} INFO - Started process (PID=550) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:05:34.686+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:05:34.689+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:05:34.688+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:05:41.609+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:05:41.633+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:05:41.633+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:05:41.647+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:05:41.646+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:05:41.672+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.996 seconds
+[2026-04-28T07:06:11.954+0000] {processor.py:186} INFO - Started process (PID=580) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:06:11.955+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:06:11.958+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:06:11.958+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:06:18.321+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:06:18.347+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:06:18.347+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:06:18.361+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:06:18.361+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:06:18.382+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.436 seconds
+[2026-04-28T07:06:48.647+0000] {processor.py:186} INFO - Started process (PID=604) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:06:48.648+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:06:48.650+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:06:48.650+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:06:54.666+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:06:54.693+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:06:54.692+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:06:54.707+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:06:54.707+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:06:54.731+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.091 seconds
+[2026-04-28T07:07:24.914+0000] {processor.py:186} INFO - Started process (PID=628) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:07:24.916+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:07:24.919+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:07:24.919+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:07:31.459+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:07:31.487+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:07:31.486+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:07:31.507+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:07:31.507+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:07:31.530+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.626 seconds
+[2026-04-28T07:08:01.813+0000] {processor.py:186} INFO - Started process (PID=652) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:08:01.815+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:08:01.818+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:08:01.818+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:08:08.448+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:08:08.474+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:08:08.473+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:08:08.489+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:08:08.489+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:08:08.509+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.703 seconds
+[2026-04-28T07:08:38.775+0000] {processor.py:186} INFO - Started process (PID=683) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:08:38.777+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:08:38.780+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:08:38.780+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:08:45.161+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:08:45.191+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:08:45.190+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:08:45.207+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:08:45.207+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:08:45.233+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.466 seconds
+[2026-04-28T07:09:15.507+0000] {processor.py:186} INFO - Started process (PID=707) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:09:15.509+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:09:15.512+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:09:15.511+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:09:21.838+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:09:21.863+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:09:21.863+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:09:21.877+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:09:21.877+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:09:21.900+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.401 seconds
+[2026-04-28T07:09:52.168+0000] {processor.py:186} INFO - Started process (PID=731) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:09:52.169+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:09:52.173+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:09:52.173+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:09:58.766+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:09:58.793+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:09:58.793+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:09:58.809+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:09:58.809+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:09:58.832+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.671 seconds
+[2026-04-28T07:10:29.048+0000] {processor.py:186} INFO - Started process (PID=755) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:10:29.050+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:10:29.055+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:10:29.054+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:10:37.267+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:10:37.295+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:10:37.294+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:10:37.311+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:10:37.310+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:10:37.334+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 8.299 seconds
+[2026-04-28T07:11:07.617+0000] {processor.py:186} INFO - Started process (PID=785) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:11:07.619+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:11:07.623+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:11:07.623+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:11:14.356+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:11:14.391+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:11:14.390+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:11:14.415+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:11:14.414+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:11:14.442+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.835 seconds
+[2026-04-28T07:11:44.628+0000] {processor.py:186} INFO - Started process (PID=809) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:11:44.630+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:11:44.634+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:11:44.633+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:11:50.794+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:11:50.819+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:11:50.818+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:11:50.832+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:11:50.832+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:11:50.853+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.234 seconds
+[2026-04-28T07:12:20.979+0000] {processor.py:186} INFO - Started process (PID=833) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:12:20.980+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:12:20.983+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:12:20.983+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:12:27.436+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:12:27.461+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:12:27.461+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:12:27.475+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:12:27.474+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:12:27.493+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.522 seconds
+[2026-04-28T07:12:57.811+0000] {processor.py:186} INFO - Started process (PID=857) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:12:57.813+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:12:57.818+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:12:57.817+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:13:05.611+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:13:05.645+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:13:05.644+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:13:05.666+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:13:05.666+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:13:05.694+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 7.896 seconds
+[2026-04-28T07:13:35.997+0000] {processor.py:186} INFO - Started process (PID=881) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:13:35.999+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:13:36.002+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:13:36.002+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:13:42.432+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:13:42.460+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:13:42.459+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:13:42.475+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:13:42.475+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:13:42.497+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.508 seconds
+[2026-04-28T07:14:12.790+0000] {processor.py:186} INFO - Started process (PID=911) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:14:12.791+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:14:12.794+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:14:12.794+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:14:18.908+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:14:18.933+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:14:18.933+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:14:18.948+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:14:18.948+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:14:18.968+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.186 seconds
+[2026-04-28T07:14:49.246+0000] {processor.py:186} INFO - Started process (PID=935) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:14:49.248+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:14:49.253+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:14:49.252+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:14:55.857+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:14:55.890+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:14:55.889+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:14:55.905+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:14:55.904+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:14:55.928+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.696 seconds
+[2026-04-28T07:15:26.229+0000] {processor.py:186} INFO - Started process (PID=959) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:15:26.231+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:15:26.234+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:15:26.233+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:15:32.737+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:15:32.764+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:15:32.763+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:15:32.778+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:15:32.777+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:15:32.798+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.578 seconds
+[2026-04-28T07:16:03.080+0000] {processor.py:186} INFO - Started process (PID=983) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:16:03.082+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:16:03.085+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:16:03.084+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:16:09.464+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:16:09.491+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:16:09.490+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:16:09.504+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:16:09.504+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:16:09.527+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.454 seconds
+[2026-04-28T07:16:39.804+0000] {processor.py:186} INFO - Started process (PID=1014) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:16:39.805+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:16:39.808+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:16:39.808+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:16:45.858+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:16:45.885+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:16:45.885+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:16:45.902+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:16:45.901+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:16:45.922+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.125 seconds
+[2026-04-28T07:17:16.056+0000] {processor.py:186} INFO - Started process (PID=1038) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:17:16.058+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:17:16.060+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:17:16.060+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:17:22.245+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:17:22.276+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:17:22.276+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:17:22.291+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:17:22.291+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:17:22.315+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.266 seconds
+[2026-04-28T07:17:52.437+0000] {processor.py:186} INFO - Started process (PID=1062) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:17:52.439+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:17:52.441+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:17:52.441+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:18:00.122+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:18:00.162+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:18:00.161+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:18:00.188+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:18:00.188+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:18:00.216+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 7.787 seconds
+[2026-04-28T07:18:30.540+0000] {processor.py:186} INFO - Started process (PID=1086) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:18:30.541+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:18:30.545+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:18:30.544+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:18:37.680+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:18:37.709+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:18:37.708+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:18:37.726+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:18:37.725+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:18:37.748+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 7.217 seconds
+[2026-04-28T07:19:08.044+0000] {processor.py:186} INFO - Started process (PID=1110) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:19:08.046+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:19:08.050+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:19:08.049+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:19:14.986+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:19:15.013+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:19:15.013+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:19:15.029+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:19:15.029+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:19:15.052+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 7.020 seconds
+[2026-04-28T07:19:45.329+0000] {processor.py:186} INFO - Started process (PID=1140) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:19:45.331+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:19:45.333+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:19:45.333+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:19:52.236+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:19:52.263+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:19:52.263+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:19:52.280+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:19:52.279+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:19:52.303+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 6.981 seconds
+[2026-04-28T07:20:22.620+0000] {processor.py:186} INFO - Started process (PID=1164) to work on /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:20:22.622+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pinecone_dag.py for tasks to queue
+[2026-04-28T07:20:22.625+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:20:22.624+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:20:29.818+0000] {processor.py:925} INFO - DAG(s) 'pinecone_pipeline' retrieved from /opt/airflow/dags/pinecone_dag.py
+[2026-04-28T07:20:29.850+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:20:29.849+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2026-04-28T07:20:29.867+0000] {logging_mixin.py:190} INFO - [2026-04-28T07:20:29.867+0000] {dag.py:4156} INFO - Setting next_dagrun for pinecone_pipeline to None, run_after=None
+[2026-04-28T07:20:29.894+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pinecone_dag.py took 7.282 seconds

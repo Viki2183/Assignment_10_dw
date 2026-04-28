@@ -1,0 +1,21 @@
+[2026-04-27T06:21:03.259+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-04-27T06:21:03.288+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: pinecone_pipeline.create_index manual__2026-04-27T06:20:51.331797+00:00 [queued]>
+[2026-04-27T06:21:03.299+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: pinecone_pipeline.create_index manual__2026-04-27T06:20:51.331797+00:00 [queued]>
+[2026-04-27T06:21:03.300+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 1
+[2026-04-27T06:21:03.324+0000] {taskinstance.py:2888} INFO - Executing <Task(_PythonDecoratedOperator): create_index> on 2026-04-27 06:20:51.331797+00:00
+[2026-04-27T06:21:03.354+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'pinecone_pipeline', 'create_index', 'manual__2026-04-27T06:20:51.331797+00:00', '--job-id', '27', '--raw', '--subdir', 'DAGS_FOLDER/pinecone_dag.py', '--cfg-path', '/tmp/tmp7758jz9h']
+[2026-04-27T06:21:03.376+0000] {standard_task_runner.py:105} INFO - Job 27: Subtask create_index
+[2026-04-27T06:21:03.377+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=476) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-27T06:21:03.378+0000] {standard_task_runner.py:72} INFO - Started process 504 to run task
+[2026-04-27T06:21:03.594+0000] {task_command.py:467} INFO - Running <TaskInstance: pinecone_pipeline.create_index manual__2026-04-27T06:20:51.331797+00:00 [running]> on host d8f5d54ee07c
+[2026-04-27T06:21:03.765+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='pinecone_pipeline' AIRFLOW_CTX_TASK_ID='create_index' AIRFLOW_CTX_EXECUTION_DATE='2026-04-27T06:20:51.331797+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-27T06:20:51.331797+00:00'
+[2026-04-27T06:21:03.771+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-04-27T06:21:03.820+0000] {discover_namespace_packages.py:12} INFO - Discovering subpackages in _NamespacePath(['/home/***/.local/lib/python3.12/site-packages/pinecone_plugins'])
+[2026-04-27T06:21:03.822+0000] {discover_plugins.py:9} INFO - Looking for plugins in pinecone_plugins.inference
+[2026-04-27T06:21:03.868+0000] {installation.py:10} INFO - Installing plugin inference into Pinecone
+[2026-04-27T06:21:04.294+0000] {python.py:240} INFO - Done. Returned value was: semantic-search-fast
+[2026-04-27T06:21:04.338+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-04-27T06:21:04.339+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=pinecone_pipeline, task_id=create_index, run_id=manual__2026-04-27T06:20:51.331797+00:00, execution_date=20260427T062051, start_date=20260427T062103, end_date=20260427T062104
+[2026-04-27T06:21:04.407+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-04-27T06:21:04.452+0000] {taskinstance.py:3900} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-27T06:21:04.457+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
